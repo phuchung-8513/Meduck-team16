@@ -18,7 +18,7 @@
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       font-family: "Be Vietnam Pro", system-ui, sans-serif;
       color: #fff;
       background:
@@ -33,7 +33,7 @@
     h1 {
       margin: 0;
       font-family: "Bungee", "Impact", sans-serif;
-      font-size: clamp(36px, 6vw, 64px);
+      font-size: clamp(28px, 4.5vw, 46px);
       letter-spacing: 6px;
       background: linear-gradient(180deg, #fff176 0%, #ffb300 55%, #ff6f00 100%);
       -webkit-background-clip: text;
@@ -44,8 +44,8 @@
     }
 
     .subtitle {
-      margin: 8px 0 0;
-      font-size: 14px;
+      margin: 6px 0 0;
+      font-size: 13px;
       font-weight: 500;
       color: #9fb3c8;
       letter-spacing: 0.5px;
@@ -61,16 +61,16 @@
     .stage {
       position: relative;
       border-radius: 16px;
-      padding: 6px;
+      padding: 5px;
       background: linear-gradient(135deg, #ffb300, #ff4757 50%, #38bdf8);
       box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(255, 140, 0, 0.18);
     }
 
     #gameCanvas {
       display: block;
-      height: min(600px, calc(100vh - 170px));
-      width: auto;
-      max-width: calc(100vw - 40px);
+      /* Chiếm gần hết màn hình, giữ đúng tỉ lệ 960:600 (= 1.6) */
+      width: min(calc(100vw - 32px), calc((100vh - 120px) * 1.6));
+      height: auto;
       aspect-ratio: 960 / 600;
       border-radius: 11px;
       background: linear-gradient(180deg, #5bc0f8 0%, #bfe7ff 70%, #8bd16b 100%);
