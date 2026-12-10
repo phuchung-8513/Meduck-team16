@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Duck Hunt</title>
+  <style>
+    body { margin: 0; background: #111; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; font-family: sans-serif; }
+    #gameCanvas { border: 2px solid #444; background: #87CEEB; }
+    #webcam { position: fixed; bottom: 16px; right: 16px; width: 200px; border: 2px solid #0f0; border-radius: 8px; transform: scaleX(-1); }
+    #startBtn { position: fixed; padding: 16px 32px; font-size: 20px; font-weight: bold; cursor: pointer; background: #ff4757; color: white; border: none; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <canvas id="gameCanvas" width="960" height="600"></canvas>
+  <video id="webcam" autoplay playsinline></video>
+  <button id="startBtn">BẮT ĐẦU CHƠI</button>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
