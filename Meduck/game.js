@@ -34,8 +34,8 @@ const SFX_PATHS = {
 
 // ---- Cấu hình bắn súng bằng tay ----
 const SHOOT_DELAY = 450;  // ms giữa 2 phát bắn
-const THUMB_DOWN = 1.1;   // tỉ lệ đạt mức này trở lên = ngón cái gập xuống (bắn)
-const THUMB_UP = 0.9;     // tỉ lệ nhỏ hơn mức này = ngón cái nhả cò (sẵn sàng bắn tiếp)
+const THUMB_DOWN = 0.9;   // tỉ lệ đạt mức này trở lên = ngón cái gập xuống (bắn)
+const THUMB_UP = 0.8;     // tỉ lệ nhỏ hơn mức này = ngón cái nhả cò (sẵn sàng bắn tiếp)
 let lastShootAt = 0;
 let shotFx = null;        // Hiệu ứng vòng nổ tại điểm vừa bắn
 let thumbArmed = true;
