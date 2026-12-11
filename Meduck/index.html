@@ -18,7 +18,7 @@
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      gap: 8px;
+      gap: 4px;
       font-family: "Be Vietnam Pro", system-ui, sans-serif;
       color: #fff;
       background:
@@ -33,7 +33,7 @@
     h1 {
       margin: 0;
       font-family: "Bungee", "Impact", sans-serif;
-      font-size: clamp(28px, 4.5vw, 46px);
+      font-size: clamp(24px, 4vw, 38px);
       letter-spacing: 6px;
       background: linear-gradient(180deg, #fff176 0%, #ffb300 55%, #ff6f00 100%);
       -webkit-background-clip: text;
@@ -44,8 +44,8 @@
     }
 
     .subtitle {
-      margin: 6px 0 0;
-      font-size: 13px;
+      margin: 4px 0 0;
+      font-size: 12px;
       font-weight: 500;
       color: #9fb3c8;
       letter-spacing: 0.5px;
@@ -69,19 +69,32 @@
     #gameCanvas {
       display: block;
       /* Chiếm gần hết màn hình, giữ đúng tỉ lệ 960:600 (= 1.6) */
-      width: min(calc(100vw - 32px), calc((100vh - 120px) * 1.6));
+      width: min(calc(100vw - 16px), calc((100vh - 92px) * 1.6));
       height: auto;
       aspect-ratio: 960 / 600;
       border-radius: 11px;
       background: linear-gradient(180deg, #5bc0f8 0%, #bfe7ff 70%, #8bd16b 100%);
     }
 
+    /* ===== Dòng tác giả ===== */
+    .credit {
+      position: fixed;
+      bottom: 12px;
+      left: 16px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      color: #7d8da1;
+      pointer-events: none;
+    }
+    .credit b { color: #ffd54f; font-weight: 700; }
+
     /* ===== Webcam ===== */
     #webcam {
       position: fixed;
       bottom: 16px;
       right: 16px;
-      width: 200px;
+      width: 150px;
       border: 2px solid #22c55e;
       border-radius: 12px;
       transform: scaleX(-1);
@@ -137,6 +150,8 @@
   <div class="stage">
     <canvas id="gameCanvas" width="960" height="600"></canvas>
   </div>
+
+  <div class="credit">Được làm bởi <b>Phúc Hưng</b> và <b>nhóm 16</b></div>
 
   <video id="webcam" autoplay playsinline></video>
   <button id="startBtn">BẮT ĐẦU CHƠI</button>
